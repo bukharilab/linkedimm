@@ -32,3 +32,9 @@ flowchart LR
 This repository is a publication and discovery hub. The original implementation and related resources are described in the publications; no executable graph database or dataset is newly released here.
 
 Related foundations: [CAIRR](https://github.com/bukharilab/CAIRR) · [CEDAR OnDemand](https://github.com/bukharilab/CEDAROnDemand) · [AIRR Community](https://github.com/airr-community/airr-standards) · [Research atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas).
+
+## Research project page
+
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Project_page-efc04b?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/BukhariLab/LinkedImm) [Bukhari Lab Research Atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas) · [Lab portfolio](https://github.com/bukharilab)
+
+**Trustworthy AI by Design — from data to deployment and beyond.**
