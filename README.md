@@ -38,3 +38,12 @@ Related foundations: [CAIRR](https://github.com/bukharilab/CAIRR) · [CEDAR OnDe
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Project_page-efc04b?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/BukhariLab/LinkedImm) [Bukhari Lab Research Atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas) · [Lab portfolio](https://github.com/bukharilab)
 
 **Trustworthy AI by Design — from data to deployment and beyond.**
+
+## Explore this research
+
+<a href="https://huggingface.co/spaces/BukhariLab/LinkedImm"><img src="https://github.com/bukharilab/bukharilab/raw/refs/heads/main/research-logo-LinkedImm.svg" width="250" alt="LinkedImm project identity"></a>
+
+[![Hugging Face project](https://img.shields.io/badge/Hugging_Face-Project-DBA238?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/LinkedImm) [![Research Atlas](https://img.shields.io/badge/Research-Atlas-1D6670?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/ResearchAtlas)
+
+- [Open-access paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8385794/) · [Publisher DOI](https://doi.org/10.1186/s12859-021-04031-9)
+- [2019 related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8547546/)
